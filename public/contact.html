@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Magesh's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Magesh</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#skills">Skills</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="main">
+    <h1>Get in Touch</h1>
+    <p class="sub">Fill out the form below and I'll get back to you soon.</p>
+
+    <div id="contactForm">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="your@email.com" />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="What would you like to say?"></textarea>
+      </div>
+      <button class="btn" onclick="sendMessage()">Send Message</button>
+    </div>
+
+    <div class="success-msg" id="successMsg">
+      ✓ Message sent! I'll get back to you within 24 hours.
+    </div>
+
+    <div class="contact-links">
+      <h2>Or reach me directly</h2>
+      <a href="mailto:https://www.linkedin.com/in/magesh-s-97a65b283/">✉ maga17242003@gmail.com</a>
+      <a href="https://www.linkedin.com/in/magesh-s-97a65b283/">🔗LinkedIn</a>
+      <a href="https://github.com/magesh-krish24">🐙 github.com/magesh</a>
+    </div>
+  </div>
+
+  <footer>© 2026 Magesh's Portfolio</footer>
+
+  <script>
+async function sendMessage() {
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  if (!name || !email || !message) {
+    alert('Please fill in all fields.');
+    return;
+  }
+
+  const data = {
+    name: name,
+    email: email,
+    message: message
+  };
+
+  try {
+
+    const response = await fetch("/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(data)
+    });
+
+    const result = await response.text();
+    console.log(result);
+
+    document.getElementById('contactForm').style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+
+  } catch (error) {
+    console.error(error);
+    alert("Error sending message");
+  }
+
+}
+</script>
+
+</body>
+</html>

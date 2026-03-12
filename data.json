@@ -1,0 +1,32 @@
+{
+  "name": "Magesh",
+  "title": "Fullstack Developer",
+  "bio": "I build web applications from front to back — clean code, solid structure, and simple user experiences.",
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "PostgreSQL",
+    "MongoDB",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "TaskFlow",
+      "description": "A real-time project management app with Kanban boards and team collaboration.",
+      "link": "#"
+    },
+    {
+      "name": "AuthKit",
+      "description": "Authentication microservice with JWT, OAuth 2.0, and multi-factor support.",
+      "link": "#"
+    },
+    {
+      "name": "Storefront",
+      "description": "Headless e-commerce store with Stripe checkout and an admin dashboard.",
+      "link": "#"
+    }
+  ]
+}

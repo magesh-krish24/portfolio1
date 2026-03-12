@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Magesh's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Magesh</a>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#projects">Education</a></li>
+      <li><a href="#skills">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#pj">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-text">
+      <p class="subtitle">Fullstack Developer</p>
+      <h1>Magesh's Portfolio</h1>
+      <p>Highly motivated <strong>Master of Computer Applications </strong>student seeking an opportunity to utilise the knowledge of 
+programming related to development and marketing domain gained during the <strong>Bachelor of Commerce 
+in Computer Applications</strong> and during the work experience at <strong>Amazon</strong>. Committed to achieving higher 
+authority’s objectives. Skilled at creating strategies and maintaining good customer experience.</p>
+      <a href="#projects" class="btn">View Education</a>
+      <a href="contact.html" class="btn btn-outline">Contact Me</a>
+    </div>
+
+    <!-- Replace "your-photo.jpg" with your actual photo filename -->
+    <div class="photo-slot" id="photoSlot">
+      <img
+        src="https://media.licdn.com/dms/image/v2/D5603AQEpKVp0zoaolw/profile-displayphoto-crop_800_800/B56ZxzhY7NIQAI-/0/1771464661452?e=1774483200&v=beta&t=9KB4Xyn3QYlcyCzve6QYdoMI0hHFfcz-drMtVpYHtKY"
+        alt="Magesh"
+        onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex'"
+      />
+      <div id="photoFallback" style="display:none; flex-direction:column; align-items:center; gap:8px;">
+        <svg width="38" height="38" viewBox="0 0 24 24" fill="none"
+          stroke="#7aadff" stroke-width="1.5" stroke-linecap="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+          <circle cx="12" cy="7" r="4"/>
+        </svg>
+        <span style="color:#7aadff; opacity:0.6;">Your Photo Here</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- Experience section -->
+  <div class="section" id="skills">
+    <h2>Experience</h2>
+    <h4><stong>Amazon, Investigator Associate</stong>, Jun 2024 - Dec 2024</h4>
+    <div><br></div>
+    <p class="experience-text">Worked and made responsible for evaluating high-risk transactions and safeguarding Amazon's global 
+customer base, profitability, and brand while maintaining a high bar of customer experience.</p>
+
+    <!-- Skill bars injected by script.js -->
+      <hr class="divider" />
+      <h2> </h2>
+    <div id="skills-list">
+      <h2>Skills</h2><div></div>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- Projects injected by script.js -->
+  <div class="section" id="projects">
+    <h2>Education</h2>
+    <div class="projects" id="projects-list"></div>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- Experience section -->
+  <div class="section" id="pj">
+    <h2>Projects</h2>
+    <h4>Real-Time Weather Forecasting Hub</h4>
+    <div><br></div>
+    <p class="experience-text">The goal of this project was to master asynchronous programming and third-party data integration. I developed a responsive web interface that fetches live weather data using RESTful APIs. I handled the JSON parsing to display specific metrics like UV Index, Humidity, and a 5-day forecast.</p>
+
+    <br>
+    <h4>Smart Expense Tracker</h4>
+    <div><br></div>
+    <p class="experience-text">Built this application to help users visualize their financial habits. Integrated using SQL 
+      to ensure data persistence, meaning all user logs are stored locally and securely. The standout feature 
+      I developed is the 'Data Visualization Module,' which uses Matplotlib to generate dynamic pie charts based on spending categories.
+       I also implemented an automated monthly budget alert system that notifies the user when
+        they exceed 80% of their set limit.</p>
+  </div>
+
+        <hr class="divider" />
+
+<div class="section" id="feedback">
+  <h2>Feedback</h2>
+  <p class="experience-text">I'd love to hear your thoughts!</p>
+  <div class="form-group">
+    <label for="fb-name">Name</label>
+    <input type="text" id="fb-name" placeholder="Your name" />
+  </div>
+  <div class="form-group">
+    <label for="fb-message">Feedback</label>
+    <textarea id="fb-message" placeholder="Write your feedback here..."></textarea>
+  </div>
+  <button class="btn" onclick="submitFeedback()">Submit</button>
+  <p id="fb-success" style="display:none; color:#6ee7b7; margin-top:14px;">✓ Thank you for your feedback!</p>
+</div>
+
+  <footer>© 2026 Magesh's Portfolio</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
